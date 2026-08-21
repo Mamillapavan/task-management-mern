@@ -954,25 +954,7 @@ Add your repository URL here:
 
 ```text
 https://github.com/Mamillapavan/task-management-mern
-```
-
-### Live Frontend
-
-Add your Vercel URL after deployment:
-
-```text
-https://your-project.vercel.app
-```
-
-### Live Backend
-
-Add your deployed backend URL after deployment:
-
-```text
-https://your-backend-url
-```
-
----
+``
 
 # 📄 License
 
